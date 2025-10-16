@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <title>Gmail Summary</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h2>📬 Gmail Summary</h2>
+    <p class="subtitle">ดูภาพรวมอีเมลใน Inbox อย่างสวยงาม</p>
+  </header>
+
+  <!-- 🔽 FILTER BAR -->
+  <div class="filters glass">
+    <select id="dateFilter">
+      <option value="all">📅 All</option>
+      <option value="today">Today</option>
+      <option value="week">This Week</option>
+    </select>
+    <select id="readFilter">
+      <option value="all">✉️ All</option>
+      <option value="unread">Unread</option>
+    </select>
+    <input type="text" id="senderFilter" placeholder="🔍 Sender..." />
+    <button id="refreshBtn" title="Refresh">⟳</button>
+  </div>
+
+  <div class="summary-grid">
+    <div class="card glass">
+      <div class="icon">📥</div>
+      <div class="details">
+        <div class="label">Emails</div>
+        <div class="value" id="count">–</div>
+      </div>
+    </div>
+
+    <div class="card glass">
+      <div class="icon">👤</div>
+      <div class="details">
+        <div class="label">Unique Senders</div>
+        <div class="value" id="unique">–</div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <h3>⭐ Top Subjects</h3>
+    <ul id="subjects"></ul>
+  </section>
+
+  <section>
+    <h3>🕒 Recent Emails</h3>
+    <div id="recent"></div>
+  </section>
+
+  <footer>Gmail Summary © 2025</footer>
+  <script src="popup.js"></script>
+</body>
+</html>
